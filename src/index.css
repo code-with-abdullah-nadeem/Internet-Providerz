@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 38 44% 96%;
+  --foreground: 268 28% 11%;
+  --card: 40 50% 99%;
+  --card-foreground: 268 28% 11%;
+  --popover: 40 50% 99%;
+  --popover-foreground: 268 28% 11%;
+  --primary: 16 86% 56%;
+  --primary-foreground: 40 60% 98%;
+  --secondary: 170 45% 26%;
+  --secondary-foreground: 40 60% 98%;
+  --muted: 38 30% 90%;
+  --muted-foreground: 268 10% 38%;
+  --accent: 170 45% 26%;
+  --accent-foreground: 40 60% 98%;
+  --destructive: 0 72% 46%;
+  --destructive-foreground: 0 0% 98%;
+  --border: 34 24% 84%;
+  --input: 34 24% 84%;
+  --ring: 16 86% 56%;
+  --radius: 0.9rem;
+  --ink: 268 28% 11%;
+  --ink-soft: 268 18% 30%;
+  --sand: 38 44% 92%;
+}
+
+body {
+  font-family: Karla, sans-serif;
+  overflow-x: clip;
+  background-color: hsl(var(--background));
+  color: hsl(var(--foreground));
+}
+
+.font-display {
+  font-family: 'Bricolage Grotesque', Karla, sans-serif;
+  font-variation-settings: 'opsz' 48;
+}
+
+.marquee-track {
+  animation: nb-marquee 32s linear infinite;
+}
+
+@keyframes nb-marquee {
+  0% {
+    transform: translate(0);
+  }
+  to {
+    transform: translate(-50%);
+  }
+}
+
+.grain-overlay {
+  background-image: radial-gradient(hsl(var(--ink-soft) / 0.35) 1px, transparent 1px);
+  background-size: 4px 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track {
+    animation: none;
+  }
+}
