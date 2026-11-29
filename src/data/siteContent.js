@@ -5,8 +5,8 @@ export const OFFICE_ADDRESS = '412 Harlow Mill Road, Suite 9, Boulder, CO 80301'
 export const MAIN_PHONE = '+1 (800) 775-0733';
 export const MAIN_PHONE_HREF = 'tel:18007750733';
 
-export const LEGAL_PHONE = '+1 (888) 408-5385';
-export const LEGAL_PHONE_HREF = 'tel:18884085385';
+export const LEGAL_PHONE = '+1 (800) 775-0733';
+export const LEGAL_PHONE_HREF = 'tel:18007750733';
 
 export const MARQUEE_ITEMS = [
   'Independent comparison platform',
