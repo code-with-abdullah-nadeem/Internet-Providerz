@@ -4,9 +4,9 @@ import { LegalPageLayout } from '../components/LegalPageLayout';
 export function TermsPage() {
   return (
     <LegalPageLayout
-      metaTitle="Terms & Conditions | Fiber Bridge Inc"
-      metaDescription="Read the Terms and Conditions for Fiber Bridge Inc, an independent comparison platform for residential internet, TV and home phone services."
-      ogDescription="Terms and Conditions for Fiber Bridge Inc, an independent comparison platform for residential internet, TV and home phone services."
+      metaTitle={`Terms & Conditions | ${BRAND_NAME}`}
+      metaDescription={`Read the Terms and Conditions for ${BRAND_NAME}, an independent comparison platform for residential internet, TV and home phone services.`}
+      ogDescription={`Terms and Conditions for ${BRAND_NAME}, an independent comparison platform for residential internet, TV and home phone services.`}
       heading="Terms & Conditions"
       intro={
         <>

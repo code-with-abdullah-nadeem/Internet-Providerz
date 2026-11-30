@@ -1,9 +1,10 @@
 import { useEffect } from 'react';
+import { SITE_URL } from '../data/siteContent';
 
-function upsertMeta(selector, attributes) {
+function upsertHeadElement(tagName, selector, attributes) {
   let el = document.head.querySelector(selector);
   if (!el) {
-    el = document.createElement('meta');
+    el = document.createElement(tagName);
     document.head.appendChild(el);
   }
   Object.entries(attributes).forEach(([key, value]) => {
@@ -11,11 +12,25 @@ function upsertMeta(selector, attributes) {
   });
 }
 
+function upsertMeta(selector, attributes) {
+  upsertHeadElement('meta', selector, attributes);
+}
+
 /**
- * Updates document title and Open Graph / Twitter metadata per route.
+ * Updates document title, canonical URL, and Open Graph / Twitter metadata per route.
  */
 export function PageMeta({ title, description, ogDescription, siteName }) {
   useEffect(() => {
+    const canonicalUrl = `${SITE_URL}${window.location.pathname}`;
+    upsertHeadElement('link', 'link[rel="canonical"]', {
+      rel: 'canonical',
+      href: canonicalUrl,
+    });
+    upsertMeta('meta[property="og:url"]', {
+      property: 'og:url',
+      content: canonicalUrl,
+    });
+
     if (title) {
       document.title = title;
       upsertMeta('meta[property="og:title"]', { property: 'og:title', content: title });

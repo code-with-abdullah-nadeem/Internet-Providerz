@@ -59,8 +59,8 @@ export function HomePage() {
   return (
     <div className="min-h-screen bg-background text-foreground pb-20">
       <PageMeta
-        title="Fiber Bridge Inc | Explore High-Speed Internet Options"
-        description="Fiber Bridge Inc is an independent comparison platform for residential internet, TV and home phone service. Call to review fiber, cable and equipment options available at your address."
+        title={`${BRAND_NAME} | Explore High-Speed Internet Options`}
+        description={`${BRAND_NAME} is an independent comparison platform for residential internet, TV and home phone service. Call to review fiber, cable and equipment options available at your address.`}
         ogDescription="Independent comparison platform for residential internet, TV and home phone options. Call to check availability at your address."
         siteName={BRAND_NAME}
       />

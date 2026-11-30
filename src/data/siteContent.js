@@ -1,12 +1,14 @@
-export const BRAND_NAME = 'Fiber Bridge Inc';
+export const BRAND_NAME = 'Best Way Solutions LLC';
+export const SITE_DOMAIN = 'fiber-internet.us';
+export const SITE_URL = 'https://fiber-internet.us';
 export const LOGO_SRC = '/images/logo.png';
 export const OFFICE_ADDRESS = '412 Harlow Mill Road, Suite 9, Boulder, CO 80301';
 
-export const MAIN_PHONE = '+1 (800) 775-0733';
-export const MAIN_PHONE_HREF = 'tel:18007750733';
+export const MAIN_PHONE = '+1 (888) 984-6096';
+export const MAIN_PHONE_HREF = 'tel:18889846096';
 
-export const LEGAL_PHONE = '+1 (800) 775-0733';
-export const LEGAL_PHONE_HREF = 'tel:18007750733';
+export const LEGAL_PHONE = '+1 (888) 984-6096';
+export const LEGAL_PHONE_HREF = 'tel:18889846096';
 
 export const MARQUEE_ITEMS = [
   'Independent comparison platform',
